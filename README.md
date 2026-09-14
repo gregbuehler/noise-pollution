@@ -3,25 +3,7 @@
 A menu bar noise generator for macOS. Five colours of noise, a volume slider, and
 nothing else — no Dock icon, no windows.
 
-```text
-┌──────────────────────────────┐
-│  Noise Pollution         ▶   │
-│  Playing Pink                │
-├──────────────────────────────┤
-│  ( ) White              ☀    │
-│  (•) Pink               〰    │
-│  ( ) Brown              ≈    │
-│  ( ) Green              🍃   │
-│  ( ) Rain               ☂    │
-│  −3 dB/octave. Balanced.     │
-├──────────────────────────────┤
-│  Volume                 40%  │
-│  🔈 ●━━━━━━━━━━━━━━     🔊   │
-├──────────────────────────────┤
-│  Launch at Login       ( ●)  │
-│  Quit Noise Pollution   ⌘Q   │
-└──────────────────────────────┘
-```
+![The Noise Pollution menu bar panel: a noise type list, volume slider, and launch-at-login toggle](docs/screenshot.png)
 
 ## Install
 
@@ -138,6 +120,7 @@ reports, never what was requested.
 ```text
 Package.swift
 Makefile
+docs/screenshot.png
 Resources/Info.plist                    LSUIElement — menu bar only
 Tools/GenerateIcon.swift                renders AppIcon.iconset
 Sources/NoisePollution/
